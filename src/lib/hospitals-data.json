@@ -1,0 +1,59 @@
+
+{
+  "hospitals": [
+    {
+      "id": "HOSP001",
+      "name": "City General Hospital",
+      "latitude": 34.0522,
+      "longitude": -118.2437,
+      "equipmentScore": 9,
+      "doctorAvailabilityScore": 8,
+      "flaggedSituation": null
+    },
+    {
+      "id": "HOSP002",
+      "name": "Downtown Medical Center",
+      "latitude": 34.043,
+      "longitude": -118.255,
+      "equipmentScore": 7,
+      "doctorAvailabilityScore": 9,
+      "flaggedSituation": "overwhelmed"
+    },
+    {
+      "id": "HOSP003",
+      "name": "Westside Emergency Care",
+      "latitude": 34.060,
+      "longitude": -118.444,
+      "equipmentScore": 8,
+      "doctorAvailabilityScore": 6,
+      "flaggedSituation": null
+    },
+    {
+      "id": "HOSP004",
+      "name": "Coastal Health Institute",
+      "latitude": 33.993,
+      "longitude": -118.46,
+      "equipmentScore": 9,
+      "doctorAvailabilityScore": 9,
+      "flaggedSituation": null
+    },
+    {
+      "id": "HOSP005",
+      "name": "North Valley Trauma Center",
+      "latitude": 34.201,
+      "longitude": -118.44,
+      "equipmentScore": 10,
+      "doctorAvailabilityScore": 7,
+      "flaggedSituation": null
+    },
+    {
+      "id": "HOSP006",
+      "name": "Eastside Community Clinic",
+      "latitude": 34.040,
+      "longitude": -118.15,
+      "equipmentScore": 6,
+      "doctorAvailabilityScore": 8,
+      "flaggedSituation": null
+    }
+  ]
+}
